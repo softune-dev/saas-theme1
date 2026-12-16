@@ -19,8 +19,8 @@ export function BannerSection({
   const divider = announcementDivider?.trim() || "✦";
 
   return (
-    <section className="border-y hairline py-5 overflow-hidden flex bg-transparent select-none">
-      <div className="flex gap-3 whitespace-nowrap font-display text-2xl md:text-3xl animate-marquee items-center text-[var(--foreground)]">
+    <section className="border-y hairline py-2.5 overflow-hidden flex bg-transparent select-none">
+      <div className="flex gap-3 whitespace-nowrap font-display text-sm md:text-base animate-marquee items-center text-[var(--foreground)]">
         {Array.from({ length: 8 }).map((_, i) => (
           <span
             key={i}
