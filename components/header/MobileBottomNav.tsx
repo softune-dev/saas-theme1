@@ -56,7 +56,7 @@ export function MobileBottomNav() {
         aria-label="Primary"
         className="fixed inset-x-0 bottom-0 z-40 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] lg:hidden"
       >
-        <div className="mx-auto flex max-w-md items-center justify-between rounded-full border border-black/5 bg-[var(--background)]/85 p-1.5 shadow-[0_10px_30px_-8px_rgba(0,0,0,0.25)] backdrop-blur-xl">
+        <div className="mx-auto flex max-w-md items-center justify-between rounded-full border border-black/10 bg-[var(--background)]/90 p-1.5 shadow-[0_14px_34px_-6px_rgba(0,0,0,0.38),0_3px_8px_rgba(0,0,0,0.14)] ring-1 ring-white/60 backdrop-blur-xl">
           {TABS.map(({ key, href, label, Icon }) => {
             const active = isActive(pathname, href);
             const inner = (
