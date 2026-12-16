@@ -44,7 +44,7 @@ export function CategoriesSection({
   const isSkeleton = categories.length === 0;
 
   return (
-    <section className="mx-auto w-full max-w-[1600px] px-6 pb-4 pt-8 md:px-10 md:pb-6 md:pt-12">
+    <section className="mx-auto w-full max-w-[1600px] px-6 pb-1 pt-6 md:px-10 md:pb-4 md:pt-12">
       <div
         className="mb-4 flex items-end justify-between gap-4 md:mb-6"
       >
@@ -59,9 +59,9 @@ export function CategoriesSection({
 
         <Link
           href="/categories"
-          className="hidden md:inline-block text-[12px] uppercase tracking-[0.24em] link-underline text-[var(--foreground)] mb-2"
+          className="inline-block shrink-0 text-[11px] md:text-[12px] uppercase tracking-[0.2em] link-underline text-[var(--foreground)] mb-1"
         >
-          See all
+          View all
         </Link>
       </div>
 

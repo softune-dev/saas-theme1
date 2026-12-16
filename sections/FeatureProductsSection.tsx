@@ -29,7 +29,7 @@ export function FeatureProductsSection({
 
   return (
     <section className="w-full bg-transparent">
-      <div className="mx-auto w-full max-w-[1600px] px-6 py-10 md:px-10 md:py-14">
+      <div className="mx-auto w-full max-w-[1600px] px-6 pb-8 pt-5 md:px-10 md:pb-14 md:pt-8">
         <div
           className="mb-6 flex items-end justify-between md:mb-8"
         >
@@ -44,9 +44,9 @@ export function FeatureProductsSection({
 
           <Link
             href="/shop"
-            className="hidden md:inline-block text-[12px] uppercase tracking-[0.24em] link-underline text-[var(--foreground)]"
+            className="inline-block shrink-0 text-[11px] md:text-[12px] uppercase tracking-[0.2em] link-underline text-[var(--foreground)]"
           >
-            Shop latest
+            View all
           </Link>
         </div>
 
