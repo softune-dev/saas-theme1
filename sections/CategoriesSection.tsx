@@ -44,9 +44,9 @@ export function CategoriesSection({
   const isSkeleton = categories.length === 0;
 
   return (
-    <section className="mx-auto w-full max-w-[1600px] px-6 py-10 md:px-10 md:py-14">
+    <section className="mx-auto w-full max-w-[1600px] px-6 pb-4 pt-8 md:px-10 md:pb-6 md:pt-12">
       <div
-        className="mb-6 flex items-end justify-between gap-4 md:mb-8"
+        className="mb-4 flex items-end justify-between gap-4 md:mb-6"
       >
         <div>
           <h2
@@ -67,14 +67,14 @@ export function CategoriesSection({
 
       {/* Embla Slider Container (No borders) */}
       <div className="overflow-hidden -mx-6 px-6 md:-mx-10 md:px-10" ref={emblaRef}>
-        <div className="flex w-full cursor-grab gap-5 pb-2 active:cursor-grabbing md:gap-8">
+        <div className="flex w-full cursor-grab gap-4 active:cursor-grabbing md:gap-6">
           {isSkeleton
             ? Array.from({ length: 6 }).map((_, i) => (
                 <div
                   key={i}
                   className="flex w-24 shrink-0 select-none flex-col items-center text-center sm:w-32 md:w-40"
                 >
-                  <div className="flex aspect-square w-full items-center justify-center rounded-full border border-stone-300/80 bg-stone-200/90">
+                  <div className="flex aspect-square w-full items-center justify-center border border-stone-300/80 bg-stone-200/90">
                     <Plus className="h-6 w-6 text-stone-500" strokeWidth={1.75} />
                   </div>
                   <span className="mt-3 font-display text-sm text-stone-500">
@@ -88,7 +88,7 @@ export function CategoriesSection({
                   href={`/shop?category=${cat.slug}`}
                   className="group flex w-24 shrink-0 flex-col items-center text-center sm:w-32 md:w-40"
                 >
-                  <span className="relative block aspect-square w-full overflow-hidden rounded-full border hairline bg-stone-200">
+                  <span className="relative block aspect-square w-full overflow-hidden border hairline bg-stone-200">
                     {cat.image ? (
                       <Image
                         src={cat.image}
