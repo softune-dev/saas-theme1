@@ -94,6 +94,13 @@ export function MobileMenu({
                     </Link>
                   </motion.div>
                 ))}
+                <Link
+                  href="/track-order"
+                  onClick={onClose}
+                  className="font-display text-2xl leading-tight tracking-tight text-[var(--foreground)] transition-opacity hover:opacity-75 sm:text-3xl"
+                >
+                  Track order
+                </Link>
               </nav>
 
               {/* Categories — real catalog, same as homepage sections */}
@@ -136,17 +143,6 @@ export function MobileMenu({
               ) : null}
             </div>
 
-            {/* Bottom quiet info & account */}
-            <div className="shrink-0 border-t hairline p-6 flex items-center justify-between text-xs uppercase tracking-widest text-stone-500">
-              <Link
-                href="/track-order"
-                onClick={onClose}
-                className="font-medium text-[var(--foreground)] transition-opacity hover:opacity-75 link-underline"
-              >
-                Track order
-              </Link>
-              <span>Nationwide delivery.</span>
-            </div>
           </motion.div>
         </>
       )}
